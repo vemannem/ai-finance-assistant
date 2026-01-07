@@ -1,0 +1,35 @@
+app:
+  name: "AI Finance Assistant"
+  version: "1.0.0"
+  debug: false
+
+llm:
+  provider: "openai"
+  model: "gpt-4o"
+  max_tokens: 2048
+  temperature: 0.7
+
+embeddings:
+  model: "text-embedding-3-small"
+  dimensions: 1536
+
+rag:
+  chunk_size: 1000
+  chunk_overlap: 200
+  top_k: 5
+  min_score: 0.7
+
+market:
+  cache_ttl: 300
+  max_retries: 3
+  timeout: 30
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+disclaimer: |
+  DISCLAIMER: This AI Finance Assistant is for educational purposes only 
+  and does not constitute financial advice. Always consult with a qualified 
+  financial advisor before making investment decisions. Past performance 
+  does not guarantee future results.

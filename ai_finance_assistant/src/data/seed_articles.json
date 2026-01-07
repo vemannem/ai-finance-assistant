@@ -1,0 +1,352 @@
+[
+  {
+    "title": "Understanding Stocks: A Beginner's Guide",
+    "text": "A stock represents ownership in a company. When you buy a stock, you become a shareholder and own a small piece of that company. Stocks are traded on exchanges like the NYSE and NASDAQ. Stock prices fluctuate based on supply and demand, company performance, and market conditions. Investing in stocks can provide returns through capital appreciation (price increases) and dividends (profit sharing). However, stocks also carry risk - you can lose money if the stock price falls.",
+    "source_url": "https://example.com/stocks-guide",
+    "category": "stocks",
+    "publish_date": "2024-01-15"
+  },
+  {
+    "title": "What are ETFs and How Do They Work?",
+    "text": "Exchange-Traded Funds (ETFs) are investment funds that trade on stock exchanges like individual stocks. They typically track an index, sector, commodity, or other assets. ETFs offer diversification because they hold many different securities. They often have lower expense ratios than mutual funds and provide tax efficiency. Popular ETFs include SPY (S&P 500), QQQ (Nasdaq 100), and VTI (Total Stock Market). ETFs are a good option for investors seeking diversified exposure with lower costs.",
+    "source_url": "https://example.com/etf-basics",
+    "category": "etfs",
+    "publish_date": "2024-01-20"
+  },
+  {
+    "title": "Bond Investing Fundamentals",
+    "text": "Bonds are debt securities where you lend money to a government or corporation in exchange for periodic interest payments and return of principal at maturity. Bonds are generally considered less risky than stocks. Key concepts include face value, coupon rate, maturity date, and yield. Bond prices move inversely to interest rates. Types include Treasury bonds, municipal bonds, and corporate bonds. Bonds play an important role in portfolio diversification and income generation.",
+    "source_url": "https://example.com/bond-fundamentals",
+    "category": "bonds",
+    "publish_date": "2024-01-25"
+  },
+  {
+    "title": "401(k) Retirement Plans Explained",
+    "text": "A 401(k) is an employer-sponsored retirement savings plan that offers tax advantages. Traditional 401(k) contributions are pre-tax, reducing your current taxable income. The money grows tax-deferred until withdrawal in retirement. Many employers offer matching contributions - essentially free money. For 2024, the contribution limit is $23,000 ($30,500 if age 50+). Early withdrawals before age 59½ typically incur a 10% penalty plus taxes. Roth 401(k) contributions are after-tax but grow tax-free.",
+    "source_url": "https://example.com/401k-guide",
+    "category": "retirement",
+    "publish_date": "2024-02-01"
+  },
+  {
+    "title": "IRA vs Roth IRA: Which is Right for You?",
+    "text": "Individual Retirement Accounts (IRAs) come in two main types. Traditional IRAs offer tax-deductible contributions and tax-deferred growth, but withdrawals are taxed as income. Roth IRAs use after-tax contributions but offer tax-free growth and withdrawals. Choose Traditional if you expect lower taxes in retirement; choose Roth if you expect higher taxes later. For 2024, the contribution limit is $7,000 ($8,000 if age 50+). Income limits apply to Roth IRA contributions.",
+    "source_url": "https://example.com/ira-comparison",
+    "category": "retirement",
+    "publish_date": "2024-02-05"
+  },
+  {
+    "title": "Understanding Capital Gains Taxes",
+    "text": "Capital gains are profits from selling investments for more than you paid. Short-term capital gains (assets held less than one year) are taxed as ordinary income. Long-term capital gains (held over one year) receive preferential tax rates: 0%, 15%, or 20% depending on income. Capital losses can offset gains. Tax-loss harvesting involves selling losing positions to offset gains. Qualified dividends also receive preferential tax treatment similar to long-term capital gains.",
+    "source_url": "https://example.com/capital-gains",
+    "category": "taxes",
+    "publish_date": "2024-02-10"
+  },
+  {
+    "title": "Tax-Loss Harvesting Strategy",
+    "text": "Tax-loss harvesting is a strategy to reduce taxes by selling investments at a loss to offset capital gains. The wash-sale rule prevents you from buying substantially identical securities within 30 days before or after the sale. You can use losses to offset gains dollar-for-dollar. Excess losses can offset up to $3,000 of ordinary income annually, with remaining losses carried forward. This strategy is most valuable for high-income investors with significant taxable accounts.",
+    "source_url": "https://example.com/tax-loss-harvesting",
+    "category": "taxes",
+    "publish_date": "2024-02-15"
+  },
+  {
+    "title": "Asset Allocation and Diversification",
+    "text": "Asset allocation is how you divide your portfolio among different asset classes: stocks, bonds, cash, real estate, etc. Diversification means not putting all eggs in one basket. A classic guideline is subtracting your age from 110 to get your stock allocation percentage. Diversification reduces risk because different assets perform differently in various market conditions. Rebalancing periodically maintains your target allocation. Consider your risk tolerance, time horizon, and goals when setting allocation.",
+    "source_url": "https://example.com/asset-allocation",
+    "category": "investing",
+    "publish_date": "2024-02-20"
+  },
+  {
+    "title": "Understanding Risk Tolerance",
+    "text": "Risk tolerance is your ability and willingness to endure investment losses. It depends on factors like time horizon, financial goals, income stability, and emotional comfort with volatility. Conservative investors prefer stability and capital preservation. Aggressive investors accept higher volatility for potentially higher returns. Moderate investors balance growth and stability. Your risk tolerance may change over time - typically becoming more conservative as you approach retirement.",
+    "source_url": "https://example.com/risk-tolerance",
+    "category": "investing",
+    "publish_date": "2024-02-25"
+  },
+  {
+    "title": "Dollar-Cost Averaging Explained",
+    "text": "Dollar-cost averaging (DCA) is investing a fixed amount at regular intervals regardless of market conditions. This strategy reduces the impact of volatility by buying more shares when prices are low and fewer when prices are high. DCA removes the emotional component of trying to time the market. It's particularly effective for long-term investors contributing to retirement accounts. However, lump-sum investing has historically outperformed DCA in rising markets.",
+    "source_url": "https://example.com/dca-strategy",
+    "category": "investing",
+    "publish_date": "2024-03-01"
+  },
+  {
+    "title": "Emergency Fund Basics",
+    "text": "An emergency fund is money set aside for unexpected expenses like job loss, medical bills, or car repairs. Financial experts recommend saving 3-6 months of living expenses. Keep emergency funds in accessible, low-risk accounts like high-yield savings accounts. Don't invest emergency funds in stocks or other volatile assets. Building an emergency fund should be a priority before aggressive investing. This safety net prevents the need to sell investments at inopportune times.",
+    "source_url": "https://example.com/emergency-fund",
+    "category": "budgeting",
+    "publish_date": "2024-03-05"
+  },
+  {
+    "title": "The Power of Compound Interest",
+    "text": "Compound interest is earning interest on both your principal and previously earned interest. Albert Einstein allegedly called it the eighth wonder of the world. The formula is A = P(1 + r/n)^(nt). Starting early is crucial - someone who invests from age 25-35 can end up with more than someone investing from 35-65. The Rule of 72 estimates doubling time: divide 72 by your annual return rate. Reinvesting dividends accelerates compounding.",
+    "source_url": "https://example.com/compound-interest",
+    "category": "investing",
+    "publish_date": "2024-03-10"
+  },
+  {
+    "title": "Understanding P/E Ratio",
+    "text": "The Price-to-Earnings (P/E) ratio compares a company's stock price to its earnings per share. A high P/E suggests investors expect higher future growth. A low P/E might indicate undervaluation or problems. The average S&P 500 P/E is historically around 15-16. Compare P/E ratios within the same industry. Forward P/E uses projected earnings while trailing P/E uses past earnings. P/E is just one valuation metric and shouldn't be used in isolation.",
+    "source_url": "https://example.com/pe-ratio",
+    "category": "stocks",
+    "publish_date": "2024-03-15"
+  },
+  {
+    "title": "Dividend Investing Strategy",
+    "text": "Dividend investing focuses on stocks that pay regular dividends. Dividend yield is annual dividends divided by stock price. Look for companies with consistent dividend growth history (Dividend Aristocrats have increased dividends for 25+ years). Dividends provide income and can be reinvested for compound growth. Qualified dividends receive preferential tax treatment. High yields can be warning signs if unsustainable. REITs are required to distribute 90% of income as dividends.",
+    "source_url": "https://example.com/dividend-investing",
+    "category": "stocks",
+    "publish_date": "2024-03-20"
+  },
+  {
+    "title": "Index Funds vs Actively Managed Funds",
+    "text": "Index funds passively track market indices like the S&P 500, while actively managed funds try to beat the market through stock selection. Index funds have lower expense ratios, typically 0.03-0.20% vs 0.50-1.50% for active funds. Studies show most active managers underperform their benchmark index over time. Index funds offer broad diversification and tax efficiency. However, active management may add value in less efficient markets or during volatile periods.",
+    "source_url": "https://example.com/index-vs-active",
+    "category": "investing",
+    "publish_date": "2024-03-25"
+  },
+  {
+    "title": "Understanding Market Capitalization",
+    "text": "Market capitalization (market cap) is a company's total value calculated by multiplying share price by outstanding shares. Large-cap companies (over $10 billion) are typically more stable. Mid-cap ($2-10 billion) offer growth potential with moderate risk. Small-cap (under $2 billion) offer higher growth potential but more volatility. Market cap helps categorize investments and build a diversified portfolio across company sizes.",
+    "source_url": "https://example.com/market-cap",
+    "category": "stocks",
+    "publish_date": "2024-04-01"
+  },
+  {
+    "title": "The Importance of Rebalancing",
+    "text": "Rebalancing means adjusting your portfolio back to your target asset allocation. Over time, some investments grow faster than others, causing drift from your targets. Rebalancing forces you to sell high and buy low. Common approaches include calendar rebalancing (quarterly, annually) or threshold rebalancing (when allocations drift by 5%+). Consider tax implications when rebalancing in taxable accounts. Rebalancing maintains your intended risk level.",
+    "source_url": "https://example.com/rebalancing",
+    "category": "investing",
+    "publish_date": "2024-04-05"
+  },
+  {
+    "title": "Understanding Mutual Funds",
+    "text": "Mutual funds pool money from many investors to buy a diversified portfolio of stocks, bonds, or other securities. They're managed by professional fund managers. Key features include diversification, professional management, and liquidity. Mutual funds are priced once daily at market close. Consider expense ratios, load fees, and tax efficiency. Index mutual funds track benchmarks while active funds seek to outperform. Minimum investments typically range from $1,000-$3,000.",
+    "source_url": "https://example.com/mutual-funds",
+    "category": "investing",
+    "publish_date": "2024-04-10"
+  },
+  {
+    "title": "HSA: The Triple Tax Advantage",
+    "text": "Health Savings Accounts (HSAs) offer unique triple tax benefits: contributions are tax-deductible, growth is tax-free, and withdrawals for qualified medical expenses are tax-free. For 2024, contribution limits are $4,150 (individual) and $8,300 (family), plus $1,000 catch-up if 55+. HSAs require enrollment in a high-deductible health plan. Unlike FSAs, HSA funds roll over indefinitely. After age 65, non-medical withdrawals are taxed as income (no penalty). HSAs can be powerful retirement savings tools.",
+    "source_url": "https://example.com/hsa-benefits",
+    "category": "taxes",
+    "publish_date": "2024-04-15"
+  },
+  {
+    "title": "529 College Savings Plans",
+    "text": "529 plans are tax-advantaged accounts for education expenses. Contributions grow tax-free, and withdrawals for qualified education expenses are tax-free. Many states offer tax deductions for contributions. Funds can be used for K-12 tuition (up to $10,000/year) and college expenses. Account owners control the funds. Unused funds can be transferred to other family members or rolled into a Roth IRA (with limitations). Investment options vary by state plan.",
+    "source_url": "https://example.com/529-plans",
+    "category": "investing",
+    "publish_date": "2024-04-20"
+  },
+  {
+    "title": "Understanding Inflation and Investing",
+    "text": "Inflation is the rate at which prices increase over time, eroding purchasing power. The Federal Reserve targets 2% annual inflation. Investments should aim to outpace inflation to maintain real purchasing power. Stocks historically outperform inflation long-term. TIPS (Treasury Inflation-Protected Securities) adjust for inflation. Real estate and commodities can provide inflation hedges. Keeping too much in cash or low-yield savings loses purchasing power to inflation over time.",
+    "source_url": "https://example.com/inflation-investing",
+    "category": "investing",
+    "publish_date": "2024-04-25"
+  },
+  {
+    "title": "Estate Planning Basics",
+    "text": "Estate planning involves preparing for the transfer of your assets after death. Key documents include wills, trusts, power of attorney, and healthcare directives. Beneficiary designations on retirement accounts and life insurance override wills. The federal estate tax exemption for 2024 is $13.61 million per person. Trusts can avoid probate and provide control over distributions. Review and update estate plans after major life events. Consider working with an estate planning attorney.",
+    "source_url": "https://example.com/estate-planning",
+    "category": "retirement",
+    "publish_date": "2024-05-01"
+  },
+  {
+    "title": "Social Security Benefits Explained",
+    "text": "Social Security provides retirement income based on your 35 highest-earning years. Full retirement age is 66-67 depending on birth year. You can claim early at 62 with reduced benefits (about 30% less) or delay until 70 for increased benefits (about 32% more). Spousal benefits are available. Benefits are adjusted annually for inflation. Social Security should be one part of retirement planning, not the entire plan. Consider the breakeven point when deciding when to claim.",
+    "source_url": "https://example.com/social-security",
+    "category": "retirement",
+    "publish_date": "2024-05-05"
+  },
+  {
+    "title": "Understanding Beta and Volatility",
+    "text": "Beta measures a stock's volatility relative to the overall market. A beta of 1 means the stock moves with the market. Beta above 1 indicates higher volatility; below 1 indicates lower volatility. Negative beta moves opposite to the market. High-beta stocks offer more upside potential but more downside risk. Conservative investors might prefer low-beta stocks. Beta is useful for portfolio construction and risk management but is based on historical data.",
+    "source_url": "https://example.com/beta-volatility",
+    "category": "stocks",
+    "publish_date": "2024-05-10"
+  },
+  {
+    "title": "The 4% Retirement Withdrawal Rule",
+    "text": "The 4% rule suggests withdrawing 4% of your portfolio in the first year of retirement, then adjusting for inflation annually. It's based on historical market returns and a 30-year retirement. A $1 million portfolio would support $40,000 annual withdrawals. Critics note changing market conditions and longer lifespans may require adjustments. Consider a flexible withdrawal strategy based on market performance. The rule provides a starting point but should be personalized.",
+    "source_url": "https://example.com/4-percent-rule",
+    "category": "retirement",
+    "publish_date": "2024-05-15"
+  },
+  {
+    "title": "REITs: Real Estate Investing Made Easy",
+    "text": "Real Estate Investment Trusts (REITs) allow investors to own real estate without buying physical property. REITs must distribute 90% of taxable income as dividends. Types include equity REITs (own properties), mortgage REITs (own loans), and hybrid REITs. They provide diversification, liquidity, and income. REIT dividends are typically taxed as ordinary income. Publicly traded REITs can be bought like stocks. Consider real estate exposure for portfolio diversification.",
+    "source_url": "https://example.com/reits-guide",
+    "category": "investing",
+    "publish_date": "2024-05-20"
+  },
+  {
+    "title": "Understanding Stock Splits",
+    "text": "A stock split increases shares outstanding while proportionally reducing share price. In a 2-for-1 split, each share becomes two shares at half the price. Your total investment value remains the same. Companies split stocks to make shares more accessible to retail investors. Reverse splits reduce shares and increase price, often to avoid delisting. Stock splits don't fundamentally change company value but can increase liquidity and attract new investors.",
+    "source_url": "https://example.com/stock-splits",
+    "category": "stocks",
+    "publish_date": "2024-05-25"
+  },
+  {
+    "title": "Municipal Bonds: Tax-Free Income",
+    "text": "Municipal bonds (munis) are issued by state and local governments. Interest is typically exempt from federal taxes and often state taxes for residents. They're suitable for investors in high tax brackets. General obligation bonds are backed by taxing authority; revenue bonds are backed by specific revenue sources. Compare tax-equivalent yields when evaluating munis vs taxable bonds. Credit quality varies; research ratings before investing. Consider muni bond funds for diversification.",
+    "source_url": "https://example.com/municipal-bonds",
+    "category": "bonds",
+    "publish_date": "2024-06-01"
+  },
+  {
+    "title": "Investment Fees and Their Impact",
+    "text": "Investment fees significantly impact long-term returns. Common fees include expense ratios, trading commissions, advisory fees, and loads. A 1% difference in fees can cost hundreds of thousands over decades. Index funds typically have the lowest expense ratios (0.03-0.20%). Actively managed funds charge 0.50-1.50% or more. Always compare fees when selecting investments. Fee disclosure is required; check the prospectus. Lower fees directly translate to higher returns.",
+    "source_url": "https://example.com/investment-fees",
+    "category": "investing",
+    "publish_date": "2024-06-05"
+  },
+  {
+    "title": "Credit Scores and Financial Health",
+    "text": "Credit scores range from 300-850 and affect loan rates, insurance premiums, and even job prospects. FICO scores are most common. Factors include payment history (35%), credit utilization (30%), length of history (15%), credit mix (10%), and new credit (10%). Aim for utilization under 30%. Check your free credit reports annually at AnnualCreditReport.com. Building good credit takes time but is essential for financial health.",
+    "source_url": "https://example.com/credit-scores",
+    "category": "budgeting",
+    "publish_date": "2024-06-10"
+  },
+  {
+    "title": "Understanding Options Trading Basics",
+    "text": "Options are contracts giving the right to buy (call) or sell (put) an asset at a specific price before expiration. Options can be used for speculation, hedging, or income generation. Key terms include strike price, expiration date, premium, and intrinsic/extrinsic value. Options are complex and can result in significant losses. Most options expire worthless. Only trade options after thoroughly understanding the risks. Consider paper trading first.",
+    "source_url": "https://example.com/options-basics",
+    "category": "stocks",
+    "publish_date": "2024-06-15"
+  },
+  {
+    "title": "Target-Date Funds Explained",
+    "text": "Target-date funds automatically adjust asset allocation as you approach retirement. They become more conservative over time (the glide path). Choose a fund with your expected retirement year (e.g., 2045 Fund). They offer simplicity and automatic rebalancing. Expense ratios vary significantly between providers. 'To' funds reach their most conservative allocation at retirement; 'through' funds continue adjusting after retirement. They're a good option for hands-off investors.",
+    "source_url": "https://example.com/target-date-funds",
+    "category": "retirement",
+    "publish_date": "2024-06-20"
+  },
+  {
+    "title": "Understanding Market Orders vs Limit Orders",
+    "text": "Market orders execute immediately at the best available price. Limit orders only execute at your specified price or better. Market orders guarantee execution but not price; limit orders guarantee price but not execution. Use limit orders for less liquid stocks or volatile markets. Stop-loss orders trigger a market order when a price is reached. Stop-limit orders trigger a limit order at the stop price. Consider order types carefully for each trade.",
+    "source_url": "https://example.com/order-types",
+    "category": "stocks",
+    "publish_date": "2024-06-25"
+  },
+  {
+    "title": "The Importance of Starting Early",
+    "text": "Time is the most powerful factor in building wealth due to compound growth. Someone investing $200/month from age 25-65 at 7% return accumulates about $525,000. Starting at 35 yields only about $244,000. Starting at 45 yields about $105,000. The early years are most valuable due to decades of compounding. Even small amounts invested early can grow significantly. Don't wait for the 'perfect' time - start now with what you can.",
+    "source_url": "https://example.com/start-early",
+    "category": "investing",
+    "publish_date": "2024-07-01"
+  },
+  {
+    "title": "Required Minimum Distributions (RMDs)",
+    "text": "RMDs are mandatory withdrawals from traditional retirement accounts starting at age 73 (as of 2023). Roth IRAs don't require RMDs during the owner's lifetime. RMD amounts are calculated based on account balance and life expectancy. Failure to take RMDs results in a 25% penalty (10% if corrected). Consider tax planning strategies before reaching RMD age. Qualified Charitable Distributions can satisfy RMDs tax-free. Roth conversions before RMD age can reduce future RMDs.",
+    "source_url": "https://example.com/rmds-explained",
+    "category": "retirement",
+    "publish_date": "2024-07-05"
+  },
+  {
+    "title": "Behavioral Finance: Avoiding Common Mistakes",
+    "text": "Behavioral biases lead to poor investment decisions. Loss aversion makes losses feel twice as painful as equivalent gains. Confirmation bias seeks information supporting existing beliefs. Herd mentality follows the crowd. Overconfidence leads to excessive trading. Recency bias overweights recent events. Combat biases with written investment plans, automatic investing, and long-term perspective. Awareness of biases is the first step to avoiding them.",
+    "source_url": "https://example.com/behavioral-finance",
+    "category": "investing",
+    "publish_date": "2024-07-10"
+  },
+  {
+    "title": "Understanding Margin Trading",
+    "text": "Margin trading involves borrowing money from your broker to buy securities. It amplifies both gains and losses. Initial margin requirements are typically 50%. Maintenance margin requires maintaining 25%+ equity. Margin calls require depositing more funds or selling securities. Interest charges apply to borrowed funds. Margin trading is risky and can result in losing more than your initial investment. Only experienced investors should consider margin trading.",
+    "source_url": "https://example.com/margin-trading",
+    "category": "stocks",
+    "publish_date": "2024-07-15"
+  },
+  {
+    "title": "International Investing Considerations",
+    "text": "International diversification can reduce portfolio risk and capture global growth. Developed markets (Europe, Japan) offer stability; emerging markets offer higher growth potential with more risk. Currency fluctuations affect returns. Consider expense ratios for international funds. ADRs (American Depositary Receipts) provide access to foreign stocks on US exchanges. International stocks don't always move with US markets, providing diversification benefits.",
+    "source_url": "https://example.com/international-investing",
+    "category": "investing",
+    "publish_date": "2024-07-20"
+  },
+  {
+    "title": "Backdoor Roth IRA Strategy",
+    "text": "The backdoor Roth IRA allows high-income earners to contribute to a Roth IRA despite income limits. It involves contributing to a traditional IRA (non-deductible) and then converting to a Roth IRA. The pro-rata rule can complicate this if you have other traditional IRA balances. Consult a tax professional before executing. The mega backdoor Roth uses after-tax 401(k) contributions for larger amounts. These strategies may be subject to future legislation changes.",
+    "source_url": "https://example.com/backdoor-roth",
+    "category": "taxes",
+    "publish_date": "2024-07-25"
+  },
+  {
+    "title": "Understanding Treasury Securities",
+    "text": "Treasury securities are debt issued by the US government. T-Bills have maturities under one year. T-Notes have 2-10 year maturities. T-Bonds have 20-30 year maturities. TIPS adjust for inflation. I-Bonds offer inflation protection with purchase limits. Treasuries are considered virtually risk-free. Interest is exempt from state/local taxes. Buy directly through TreasuryDirect.gov or through brokers. Treasuries are foundation of fixed-income portfolios.",
+    "source_url": "https://example.com/treasury-securities",
+    "category": "bonds",
+    "publish_date": "2024-08-01"
+  },
+  {
+    "title": "The Importance of an Investment Policy Statement",
+    "text": "An Investment Policy Statement (IPS) documents your investment goals, strategy, and guidelines. It includes risk tolerance, time horizon, target asset allocation, rebalancing rules, and investment criteria. An IPS provides discipline during market volatility. Review and update annually or after major life changes. It serves as a roadmap and prevents emotional decisions. Both individual investors and institutions benefit from formal investment policies.",
+    "source_url": "https://example.com/investment-policy",
+    "category": "investing",
+    "publish_date": "2024-08-05"
+  },
+  {
+    "title": "Sector Investing: Risks and Opportunities",
+    "text": "Sector investing concentrates holdings in specific industries like technology, healthcare, or energy. It can provide higher returns if the sector outperforms but increases risk through lack of diversification. Sectors go through cycles - some perform better in different economic conditions. Sector ETFs and mutual funds provide easy access. Consider sector exposure within your overall portfolio. Most investors should maintain diversified holdings with selective sector tilts.",
+    "source_url": "https://example.com/sector-investing",
+    "category": "investing",
+    "publish_date": "2024-08-10"
+  },
+  {
+    "title": "Understanding Expense Ratios",
+    "text": "The expense ratio is the annual fee charged by funds, expressed as a percentage of assets. It covers management, administration, and operational costs. Index funds typically charge 0.03-0.10%. Active funds often charge 0.50-1.50% or more. A 1% expense ratio on $100,000 costs $1,000 annually. Over 30 years, this difference compounds significantly. Always compare expense ratios when selecting funds. Lower costs directly improve your returns.",
+    "source_url": "https://example.com/expense-ratios",
+    "category": "investing",
+    "publish_date": "2024-08-15"
+  },
+  {
+    "title": "Qualified Dividends vs Ordinary Dividends",
+    "text": "Qualified dividends receive preferential tax treatment (0%, 15%, or 20% rates). They must be from US corporations or qualified foreign corporations and meet holding period requirements. Ordinary dividends are taxed as regular income (up to 37%). REIT dividends are typically ordinary. Most dividends from US stocks and established foreign companies are qualified. Check your 1099-DIV for the breakdown. This distinction significantly affects after-tax returns.",
+    "source_url": "https://example.com/dividend-taxes",
+    "category": "taxes",
+    "publish_date": "2024-08-20"
+  },
+  {
+    "title": "Setting Financial Goals",
+    "text": "Effective financial goals are Specific, Measurable, Achievable, Relevant, and Time-bound (SMART). Common goals include emergency fund, debt payoff, home purchase, education, and retirement. Prioritize goals based on urgency and importance. Calculate the required monthly savings for each goal. Track progress regularly. Adjust goals as circumstances change. Written goals with specific amounts and dates are more likely to be achieved.",
+    "source_url": "https://example.com/financial-goals",
+    "category": "budgeting",
+    "publish_date": "2024-08-25"
+  },
+  {
+    "title": "Understanding Net Worth",
+    "text": "Net worth is assets minus liabilities - what you own minus what you owe. Assets include cash, investments, real estate, and valuable possessions. Liabilities include mortgages, loans, and credit card debt. Track net worth monthly or quarterly to measure progress. The average American household net worth varies significantly by age and income. Focus on growing net worth over time through saving, investing, and debt reduction. Net worth is a key indicator of financial health.",
+    "source_url": "https://example.com/net-worth",
+    "category": "budgeting",
+    "publish_date": "2024-09-01"
+  },
+  {
+    "title": "Roth Conversion Strategies",
+    "text": "Roth conversions move funds from traditional to Roth accounts, paying taxes now for tax-free growth later. Consider conversions during low-income years, early retirement, or market downturns. Spread conversions over multiple years to manage tax brackets. Conversions are irrevocable. Factor in state taxes and Medicare premium impacts. Roth conversions can reduce future RMDs. Consult a tax professional to analyze your specific situation.",
+    "source_url": "https://example.com/roth-conversion",
+    "category": "taxes",
+    "publish_date": "2024-09-05"
+  },
+  {
+    "title": "Investment Account Types Compared",
+    "text": "Different account types offer different tax treatments. Taxable brokerage accounts have no contribution limits but generate annual taxes. Traditional IRA/401(k) offers tax-deferred growth with taxes on withdrawal. Roth accounts offer tax-free growth and withdrawal. HSAs offer triple tax advantages for medical expenses. 529 plans offer tax-free growth for education. Choose accounts based on your goals, timeline, and current/expected tax rates.",
+    "source_url": "https://example.com/account-types",
+    "category": "investing",
+    "publish_date": "2024-09-10"
+  },
+  {
+    "title": "Understanding Yield Curve",
+    "text": "The yield curve graphs interest rates across different bond maturities. A normal curve slopes upward - longer maturities have higher yields. An inverted curve (short-term rates higher than long-term) has historically preceded recessions. A flat curve suggests economic uncertainty. The yield curve reflects market expectations about future interest rates and economic growth. Monitor the yield curve as an economic indicator.",
+    "source_url": "https://example.com/yield-curve",
+    "category": "bonds",
+    "publish_date": "2024-09-15"
+  },
+  {
+    "title": "Charitable Giving Strategies",
+    "text": "Strategic charitable giving can provide tax benefits while supporting causes you care about. Donate appreciated securities to avoid capital gains and get a deduction. Donor-Advised Funds allow bunching donations for larger deductions. Qualified Charitable Distributions from IRAs satisfy RMDs tax-free. Charitable Remainder Trusts provide income and eventual charitable gifts. Document donations properly for tax purposes. Consider the standard deduction vs itemizing.",
+    "source_url": "https://example.com/charitable-giving",
+    "category": "taxes",
+    "publish_date": "2024-09-20"
+  }
+]
